@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "mailcap-2.1.54.tar.xz",
+      "gost12": "bde3079cf4767e13c3515296315f1a9c5debaee5f9111629cb3b35b565e42491",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "mailcap-2.1.54.tar.xz",
+      "remote_url": "https://pagure.io/releases/mailcap/mailcap-2.1.54.tar.xz",
+      "sha256": "9a4032202fc0d2b0858f41b167389a9cfe52ac24ec282e6479b90765319de113",
+      "size": 25720,
+      "token": "https://pagure.io/releases/mailcap/mailcap-2.1.54.tar.xz",
+      "wanted": "mailcap-2.1.54.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "mailcap",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.1.54-1",
+    "name": "mailcap",
+    "release": "1",
+    "version": "2.1.54"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "mailcap.spec",
+    "gost12": "ec65be71a6106ee2c4f8c8c2b7d03f9f8daccd64a0c47f22f0e47227c49a13d4",
+    "preprocessed_sha256": "2448aa5f65cf859b966399eae09faf464b2236ad259618aa14a3bdfbb6b36529",
+    "sha256": "f95da952854162f99e4ef2ff27eecadda0414217573727a4838cf3932f0fb9eb"
+  }
+}

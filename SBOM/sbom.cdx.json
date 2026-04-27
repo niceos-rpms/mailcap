@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pagure.io/mailcap"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-Fedora-Public-Domain AND MIT AND metamail"
+          }
+        }
+      ],
+      "name": "mailcap",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "mailcap"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.1.54-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "f95da952854162f99e4ef2ff27eecadda0414217573727a4838cf3932f0fb9eb"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0f2d1d5f19ea3e7d392cdc3db61943cbe70e938507281f08213577948d34ed6b"
+        }
+      ],
+      "purl": "pkg:rpm/mailcap@2.1.54-1",
+      "type": "library",
+      "version": "2.1.54-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9a4032202fc0d2b0858f41b167389a9cfe52ac24ec282e6479b90765319de113"
+        }
+      ],
+      "name": "mailcap-2.1.54.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://pagure.io/releases/mailcap/mailcap-2.1.54.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "mailcap-2.1.54.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pagure.io/mailcap"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-Fedora-Public-Domain AND MIT AND metamail"
+          }
+        }
+      ],
+      "name": "mailcap",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "mailcap"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.1.54-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "f95da952854162f99e4ef2ff27eecadda0414217573727a4838cf3932f0fb9eb"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0f2d1d5f19ea3e7d392cdc3db61943cbe70e938507281f08213577948d34ed6b"
+        }
+      ],
+      "purl": "pkg:rpm/mailcap@2.1.54-1",
+      "type": "library",
+      "version": "2.1.54-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

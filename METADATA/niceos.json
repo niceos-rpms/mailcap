@@ -1,0 +1,99 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:mailcap:mailcap:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "make",
+      "perl",
+      "python3"
+    ],
+    "Requires": [
+      "nginx"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/mailcap@2.1.54-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "0f2d1d5f19ea3e7d392cdc3db61943cbe70e938507281f08213577948d34ed6b",
+  "metadata_format": 2,
+  "package_dir": "mailcap",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/mailcap.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "mailcap-2.1.54.tar.xz",
+        "gost12": "bde3079cf4767e13c3515296315f1a9c5debaee5f9111629cb3b35b565e42491",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "mailcap-2.1.54.tar.xz",
+        "remote_url": "https://pagure.io/releases/mailcap/mailcap-2.1.54.tar.xz",
+        "sha256": "9a4032202fc0d2b0858f41b167389a9cfe52ac24ec282e6479b90765319de113",
+        "size": 25720,
+        "token": "https://pagure.io/releases/mailcap/mailcap-2.1.54.tar.xz",
+        "wanted": "mailcap-2.1.54.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.1.54-1",
+    "gost12": "ec65be71a6106ee2c4f8c8c2b7d03f9f8daccd64a0c47f22f0e47227c49a13d4",
+    "license": "LicenseRef-Fedora-Public-Domain AND MIT AND metamail",
+    "name_tag": "mailcap",
+    "preprocessed_sha256": "2448aa5f65cf859b966399eae09faf464b2236ad259618aa14a3bdfbb6b36529",
+    "release": "1",
+    "sha256": "f95da952854162f99e4ef2ff27eecadda0414217573727a4838cf3932f0fb9eb",
+    "summary": "Defines default actions for MIME types",
+    "url": "https://pagure.io/mailcap",
+    "version": "2.1.54"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "pagure.io"
+    ]
+  }
+}
